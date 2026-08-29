@@ -21,14 +21,14 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
     - [ ] Check my finances.
     - [ ] Spritz my nose against hay fever.
     - [ ] Take my pills.   
-- [ ] 7a🍴🌅.
+- [ ] 7a🍴.
     - [ ] Breakfast.
-- [ ] 12p🍴🕛🌇?
+- [ ] 1p🍴?
     - [ ] Lunch.
     - [ ] Discuss dinner plans.
-- [ ] 7p🍴🌇.
+- [ ] 7p🍴.
     - [ ] Dinner.
-- [ ] 10p🪥⏰💧📶😴.
+- [ ] 9p🪥⏰💧📶😴.
     - [ ] Brush my teeth.
     - [ ] Check on my alarm clocks.
     - [ ] Check on bedside water.
