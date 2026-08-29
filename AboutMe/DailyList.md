@@ -21,16 +21,17 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
     - [ ] Check my finances.
     - [ ] Spritz my nose against hay fever.
     - [ ] Take my pills.   
-- [ ] 7a🍴.
+- [ ] 7a🍴🌅.
     - [ ] Breakfast.
-- [ ] 12p🍴🌃?
+- [ ] 12p🍴🕛🌇?
     - [ ] Lunch.
     - [ ] Discuss dinner plans.
-- [ ] 7p🍴.
+- [ ] 7p🍴🌇.
     - [ ] Dinner.
-- [ ] 10p🪥⏰📶😴.
+- [ ] 10p🪥⏰💧📶😴.
     - [ ] Brush my teeth.
     - [ ] Check on my alarm clocks.
+    - [ ] Check on bedside water.
     - [ ] Charge my phone.
     - [ ] Go to sleep.
 - [ ] 🖖🚶🏽♾️🤹🪢🎵🌱.
@@ -50,9 +51,9 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
     - [ ] Log: Reflect, journal.
 - [ ] 🐸🏡📵💧🧿.
     - [ ] "Eat a live frog". Usually work.
-    - [ ] Housework. Dishes, trash, repairs, etc.
+    - [ ] Housework. Dishes, trash, repairs, yard, etc.
     - [ ] Minimize phone use, doom scrolling, etc.
-    - [ ] Hydrate. Check my water bottle.
+    - [ ] Hydrate. 
     - [ ] Eyedrops as needed. Also Evil Eye.
 
 ## My Weekly List with Notes
@@ -78,7 +79,7 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
     - [ ] Refresh my Supplements, Vitamins, etc. This is actually R/p2w.
         - [ ] MTWRFSU Alopurinol 100 mg, Multivitamins, D 50 mcg (2000 IU)
         - [ ] --W--S- Ca 1g, Mg 400 mg, Zn 25 mg, D 15 mcg (600 IU RDA)
-        - [ ] -T-R--- Glucosamine 1.5g, Chondroitin MSM Turmeric 1.2 g
+        - [ ] -T-R--- Glucosamine 1.5g, Chondroitin 1.2 g, Turmeric 1 g
         - [ ] M--R--- Undenatured Type II Collagen 40 mg
         - [ ] ----F-- Fish Oil 1 g
 - [ ] S🛒.
