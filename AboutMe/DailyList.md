@@ -23,7 +23,7 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
     - [ ] Take my pills.   
 - [ ] 7a🍴.
     - [ ] Breakfast.
-- [ ] 1p🍴?
+- [ ] 1p🍴🌇?
     - [ ] Lunch.
     - [ ] Discuss dinner plans.
 - [ ] 7p🍴.
@@ -58,12 +58,10 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
 
 ## My Weekly List with Notes
 
-- [ ] MT🚪🔔.
-    - [ ] Doorbell.
+- [ ] WF👣 👃🪒👁️.
+    - [ ] Nails, nose, shave, eye drops.
 - [ ] T🏋️.
     - [ ] Heavier lifting or resistance.
-- [ ] WS👣 👃🪒👁️.
-    - [ ] Nails, nose, shave, eye drops.
 - [ ] R🤸🏃🚴🚣🏊⚾🏀. 
     - [ ] Vigorous physical activity. E.g.
         - [ ] Gymnastics.
@@ -72,17 +70,19 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
         - [ ] Rowing.
         - [ ] Swimming.
         - [ ] Sports. E.g. Baseball, basketball.
-- [ ] FSU💧🌿.
-    - [ ] Water plants.
-- [ ] S⚖️🫀💊.
+- [ ] FSU🚪🔔.
+    - [ ] Doorbell.
+- [ ] S⚖️👣🫀💊.
+    - [ ] Treat my great toes.
     - [ ] Log my weight, blood pressure, and heart rate.
     - [ ] Refresh my Supplements, Vitamins, etc. This is actually R/p2w.
         - [ ] MTWRFSU Alopurinol 100 mg, Multivitamins, D 50 mcg (2000 IU)
-        - [ ] --W--S- Ca 1g, Mg 400 mg, Zn 25 mg, D 15 mcg (600 IU RDA)
-        - [ ] -T-R--- Glucosamine 1.5g, Chondroitin 1.2 g, Turmeric 1 g
+        - [ ] --W--S- Ca 1g, Mg 400 mg, Zn 25 mg
+        - [ ] -T----- Glucosamine 1.5g, Chondroitin 1.2 g
+        - [ ] ---R--- Turmeric 1 g
         - [ ] M--R--- Undenatured Type II Collagen 40 mg
         - [ ] ----F-- Fish Oil 1 g
-- [ ] S🛒.
+- [ ] SU🛒.
     - [ ] Groceries
 - [ ] SU🥰.
     - [ ] Cuddling.
