@@ -76,7 +76,7 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
     - [ ] Treat my great toes.
     - [ ] Log my weight, blood pressure, and heart rate.
     - [ ] Refresh my Supplements, Vitamins, etc. This is actually R/p2w.
-        - [ ] MTWRFSU Alopurinol 100 mg, Multivitamins, D 50 mcg (2000 IU)
+        - [ ] MTWRFSU Alopurinol 100 mg, Multivitamins, D 50 mcg (2000 IU. Skip after I run out.)
         - [ ] --W--S- Ca 1g, Mg 400 mg, Zn 25 mg
         - [ ] -T----- Glucosamine 1.5g, Chondroitin 1.2 g
         - [ ] ---R--- Turmeric 1 g
