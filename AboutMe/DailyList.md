@@ -28,11 +28,12 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
     - [ ] Discuss dinner plans.
 - [ ] 7p🍴.
     - [ ] Dinner.
-- [ ] 9p🪥⏰💧📶😴.
+- [ ] 9p🪥⏰💧📶⏭️😴.
     - [ ] Brush my teeth.
     - [ ] Check on my alarm clocks.
     - [ ] Check on bedside water.
     - [ ] Charge my phone.
+    - [ ] Next TODO. Uncheck, review.
     - [ ] Go to sleep.
 - [ ] 🖖🚶🏽♾️🤹🪢🎵🌱.
     - [ ] Mild physical activity. E.g.
@@ -58,7 +59,7 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
 
 ## My Weekly List with Notes
 
-- [ ] WF👣 👃🪒👁️.
+- [ ] MRS👣 👃🪒👁️.
     - [ ] Nails, nose, shave, eye drops.
 - [ ] T🏋️.
     - [ ] Heavier lifting or resistance.
