@@ -45,6 +45,28 @@ The Obsidian image syntax only works in Obsidian:
 - `![[2025-01-02_Musk_Trump_fire_This_is_fine.jpg]]`
 - `![[2025-01-02_Musk_Trump_fire_This_is_fine.jpg|100]]`. Scale by width
 
+Obsidian renders Mermaid diagrams natively in reading view and live preview. No plugins needed. Just add a mermaid code block to any note and switch to reading mode to see the rendered diagram.
+
+```mermaid
+mindmap
+    root((Project))
+        Planning
+            Requirements
+            Timeline
+        Development
+            Frontend
+            Backend
+        Testing
+            Unit Tests
+            Integration
+```
+```mermaid  
+graph TD
+    A[Start] --> B{Is it working?}
+    B -- Yes --> C[Great!]
+    B -- No --> D[Check syntax]
+```
+
 References:
 - https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax
 - https://help.obsidian.md/Editing+and+formatting/HTML+content
@@ -204,3 +226,4 @@ zEnd:
 - https://en.wikipedia.org/wiki/Obsidian_(software)
 - https://www.reddit.com/r/ObsidianMD/comments/ojclli/is_it_possible_to_use_git_with_obsidian_mobile/
 - https://www.reddit.com/r/ObsidianMD/comments/k0po5z/which_is_better_wikilinks_or_markdown_links/
+- https://www.mermaideditor.io/integrations/obsidian
