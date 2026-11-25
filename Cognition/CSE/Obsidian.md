@@ -45,7 +45,7 @@ The Obsidian image syntax only works in Obsidian:
 - `![[2025-01-02_Musk_Trump_fire_This_is_fine.jpg]]`
 - `![[2025-01-02_Musk_Trump_fire_This_is_fine.jpg|100]]`. Scale by width
 
-Obsidian renders Mermaid diagrams natively in reading view and live preview. No plugins needed. Just add a mermaid code block to any note and switch to reading mode to see the rendered diagram.
+Obsidian renders Mermaid diagrams natively in reading view and live preview. No plugins needed. Just add a mermaid code block to any note and switch to reading mode to see the rendered diagram. All standard Mermaid types work: flowchart, sequence, class, ER, Gantt, pie, state, mindmap, and more. Obsidian typically bundles a recent version of Mermaid.js.
 
 ```mermaid
 mindmap
@@ -71,6 +71,9 @@ References:
 - https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax
 - https://help.obsidian.md/Editing+and+formatting/HTML+content
 - https://help.obsidian.md/Linking+notes+and+files/Internal+links
+- https://www.mermaideditor.io/integrations/obsidian
+    - https://www.mermaideditor.io/diagrams
+    - https://mermaid.ai/open-source/syntax/flowchart.html. Basic syntax.
 
 ## Plugins
 
