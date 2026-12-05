@@ -78,10 +78,10 @@ Not everyday is the same, but it's soothing to have a familiar routine and rhyth
     - [ ] Log my weight, blood pressure, and heart rate.
     - [ ] Refresh my Supplements, Vitamins, etc. This is actually R/p2w.
         - [ ] MTWRFSU Alopurinol 100 mg, Multivitamins, D 50 mcg (2000 IU. Skip after I run out.)
-        - [ ] --W--S- Ca 1g, Mg 400 mg, Zn 25 mg
+        - [ ] M------ Undenatured Type II Collagen 40 mg
         - [ ] -T----- Glucosamine 1.5g, Chondroitin 1.2 g
+        - [ ] --W---- Ca 1g, Mg 400 mg, Zn 25 mg
         - [ ] ---R--- Turmeric 1 g
-        - [ ] M--R--- Undenatured Type II Collagen 40 mg
         - [ ] ----F-- Fish Oil 1 g
 - [ ] SU🛒.
     - [ ] Groceries
