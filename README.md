@@ -50,8 +50,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 Double dot notation for [cardinality requirements](https://en.wikipedia.org/wiki/Cardinality_(data_modeling)). E.g. To specify that set has 1 to 3 items, I would denote it as `1..3`.
 
-Two spaces (`  `) for indentation when writing about code, unless the system requires otherwise. 4 spaces looks better, hard tabs can be adjusted, but if you have to hand type code and hard tabs are not available, then 2 spaces is what works. 
-- 2025-02-16 After years of entering indentation as 2 spaces, I will try 4 spaces.
+Two spaces (`  `) for indentation when writing about code, unless the system requires otherwise. 4 spaces looks better, hard tabs can be adjusted to display the width of your preference, but if you have to hand type code and hard tabs are not available, then in my experience 2 spaces is the best compromise. 
 
 The [Latin abbreviations](https://en.wikipedia.org/wiki/List_of_Latin_abbreviations) I tend to use most often:
 - `ca.`. *circa*. "around".
