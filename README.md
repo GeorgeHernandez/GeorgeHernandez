@@ -21,9 +21,9 @@ This repo has several functions:
 - It's an "About Me" for George Hernandez.
 - It's a public web log (blog) by George Hernandez.
 
-This repo is currently made with [Obsidian](https://obsidian.md/) and is best viewed with Obsidian. If viewed and navigated at [GitHub](https://github.com/) without Obsidian, then the  Obsidian Wikilinks that use double bracket syntax (`[[foo]]`) wont work. 
+This repo is currently made with [Obsidian](https://obsidian.md/) and is best viewed with Obsidian. If viewed and navigated at [GitHub](https://github.com/) without Obsidian, then the Obsidian Wikilinks that use double bracket syntax (`[[foo]]`) wont work. 
 
-This repo was previously written mainly in [Visual Studio Code](https://code.visualstudio.com/).
+As needed, I will use either an installed version of [Visual Studio Code](https://code.visualstudio.com/) or an [online version](https://vscode.dev/).
 
 ## Site Conventions
 
