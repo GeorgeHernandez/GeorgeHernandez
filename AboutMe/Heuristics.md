@@ -49,9 +49,11 @@ A [heuristic](https://en.wikipedia.org/wiki/Heuristic) is any approach to proble
 - If you don't have perspective, then you may just be reacting.
 - Effectiveness != Efficacy. Efficacy implies causation proved by deconfounding other variables, whereas effectiveness implies correlation with outcomes regardless of presence of other variables.
 - Effectiveness > Efficiency.
-  - Effectiveness has different components. E.g. If an exercise is not safe, then it's not effective; hence safety > efficiency. E.g. If a close vote count is not accurate, then it's not effective; hence accuracy > efficiency.
-  - Slow is smooth. Smooth is fast.
-  - Within the boundaries of the laws of nature, compliance requirements, etc., you want to balance (freedom, options, creativity, flexibility, efficiency, etc.) against (safety, timeliness, priorities, focus, context, best practices, etc).
+  - Effectiveness has different components. 
+      - E.g. If an exercise is not safe, then it's not effective; hence safety > efficiency. And yet sometimes a risky way is the only way.
+      - E.g. If a close vote count is not accurate, then it's not effective; hence accuracy > efficiency. And yet sometimes less accurate is sufficient.
+  - Slow is smooth, and smooth is fast. "Slowly is the fastest way to get to where you want to be" - André De Shield. In both phrases "fast" means secure as in "fasten your seatbelts".
+  - Within the boundaries of the laws of nature, compliance requirements, etc., you want to balance (freedom, options, creativity, flexibility, efficiency, etc.) against (safety, timeliness, priorities, focus, context, best practices, etc.).
 - Prioritize
   - Sequence matters. E.g. Recipes follow a sequence.
   - [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle). Roughly 80% of consequences come from 20% of causes. The vital few with the most ROI.
